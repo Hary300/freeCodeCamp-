@@ -1,0 +1,63 @@
+body {
+  font-family: sans-serif;
+  background: #111827;
+  color: #f9fafb;
+  padding: 24px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.box {
+  width: 100%;
+  height: 180px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 8px;
+}
+
+/* 1. Patokan ke sisi terdekat */
+.closest-side {
+  background: radial-gradient(
+    circle closest-side at 25% 35%,
+    red 0%,
+    yellow 45%,
+    green 100%
+  );
+}
+
+/* 2. Patokan ke pojok terdekat */
+.closest-corner {
+  background: radial-gradient(
+    circle closest-corner at 25% 35%,
+    red 0%,
+    yellow 45%,
+    green 100%
+  );
+}
+
+/* 3. Patokan ke pojok terjauh */
+.farthest-corner {
+  background: radial-gradient(
+    circle farthest-corner at 25% 35%,
+    red 0%,
+    yellow 45%,
+    green 100%
+  );
+}
+.farthest-side {
+  background: radial-gradient(
+    circle farthest-side at 25% 35%,
+    red 0%,
+    yellow 45%,
+    green 100%
+  );
+}
